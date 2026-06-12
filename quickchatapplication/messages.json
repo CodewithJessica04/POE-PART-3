@@ -1,0 +1,64 @@
+[
+    {
+        "messageNumber": 1,
+        "recipient": "+27832122917",
+        "messageID": "4929439321",
+        "messageHash": "49:1:HELLOWORLD",
+        "messageContent": "Hello World!",
+        "status": "sent"
+    },
+    {
+        "messageNumber": 6,
+        "sender": "+27788048123",
+        "recipient": "+27771235678",
+        "messageID": "3801801572",
+        "messageHash": "38:6:HELLOWORLD",
+        "messageContent": "Hello world",
+        "status": "sent"
+    },
+    {
+        "messageNumber": 7,
+        "sender": "+27788048123",
+        "recipient": "+27790987653",
+        "messageID": "2872333308",
+        "messageHash": "28:7:IJAVA",
+        "messageContent": "I love Java",
+        "status": "sent"
+    },
+    {
+        "messageNumber": 8,
+        "sender": "+27788048123",
+        "recipient": "+27760987896",
+        "messageID": "3680675460",
+        "messageHash": "36:8:FINALYEAR",
+        "messageContent": "Final year!",
+        "status": "stored"
+    },
+    {
+        "messageNumber": 1,
+        "sender": "+27788048123",
+        "recipient": "+27780987639",
+        "messageID": "4109569124",
+        "messageHash": "41:1:HELLOWORLD",
+        "messageContent": "Hello World!",
+        "status": "sent"
+    },
+    {
+        "messageNumber": 2,
+        "sender": "+27788048123",
+        "recipient": "+27760987639",
+        "messageID": "8779919782",
+        "messageHash": "87:2:IJAVA",
+        "messageContent": "I love Java!",
+        "status": "sent"
+    },
+    {
+        "messageNumber": 3,
+        "sender": "+27788048123",
+        "recipient": "+27780987639",
+        "messageID": "8754228149",
+        "messageHash": "87:3:LET'STOGETHER",
+        "messageContent": "Let's code together!",
+        "status": "stored"
+    }
+]
